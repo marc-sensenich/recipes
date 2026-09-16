@@ -7,6 +7,8 @@ date: 2021-01-08T18:23:53-05:00
 
 ## Ingredients
 
+### Full Recipe
+
 - 16 oz cavatappi or elbow macaroni, cooked and drained
 - 1 tsp. salt
 - 1/2 tsp. pepper
@@ -17,10 +19,22 @@ date: 2021-01-08T18:23:53-05:00
 - 3 1/2 cups whole milk, warm
 - 5 cups of sharp cheddar cheese, shredded
 
+### 1/2 Recipe
+
+- 8 oz cavatappi or elbow macaroni, cooked and drained
+- 1/2 tsp. salt
+- 1/4 tsp. pepper
+- 3/8 tsp. dry mustard
+- 1/8 tsp. cayenne pepper
+- 2 Tbsp. butter
+- 2 Tbsp. flour
+- 1 3/4 cups whole milk, warm
+- 2 1/2 cups of sharp cheddar cheese, shredded
+
 ## Instructions
 
 - Preheat oven to 350&deg;F
-- Pour cooked macaroni into a 3 qt. baking dish
+- Pour cooked macaroni into a 3 qt. baking dish (1.5 qt. baking dish if making half recipe)
 - Mix salt, pepper, dry mustard, and cayenne pepper in a small bowl and set aside
 - Melt butter in large saucepan over low heat
 - Stir in flour into the melted butter to form a roux
