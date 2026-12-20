@@ -4,7 +4,7 @@ date: 2023-09-01T17:46:50-04:00
 ---
 
 {{< hint info >}}
-**Makes ~3 dozen cookies**
+**Makes ~5 dozen cookies with a size 70 scoop**
 {{< /hint >}}
 
 ## Ingredients
@@ -27,7 +27,6 @@ date: 2023-09-01T17:46:50-04:00
 - Beat in egg and orange zest
 - Gradually mix flour mixture into butter mixture.
 - Stir in white chocolate chips and mix well.
-- Add chocolate chips and mix well
 - Use a size 70 scoop (~1 Tbsp) to form the dough into balls and place them evenly on the prepared cookie sheeet
 - Bake for 10-12 minutes. Take them out when they are just starting to turn brown.
 - Let them sit on the baking pan for 2 minutes before removing to cooling rack.
