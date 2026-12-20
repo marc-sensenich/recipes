@@ -13,7 +13,7 @@ date: 2023-09-01T17:46:50-04:00
 - 1/2 cup granulated white sugar
 - 1/2 cup packed brown sugar
 - 1 large egg
-- 1 Tbsp. orange zest
+- 1 Tbsp. orange zest (About 2 large oranges)
 - 2 1/4 cups all-purpose flour
 - 3/4 tsp. baking soda
 - 1/2 tsp. salt
