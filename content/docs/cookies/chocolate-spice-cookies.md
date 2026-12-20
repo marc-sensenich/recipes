@@ -7,9 +7,8 @@ date: 2020-12-04T19:36:42-05:00
 
 ## Ingredients
 
-{{< hint info >}}
-**Makes ~4 dozen cookies with a size 40 scoop**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~4 dozen cookies with a size 40 scoop**
 
 - 1 cup Crisco
 - 1.5 cup milk

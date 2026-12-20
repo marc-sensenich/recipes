@@ -4,9 +4,8 @@ date: 2024-09-02T15:53:20-04:00
 ---
 
 # Aunt Jan's Brownie Frosting
-{{< hint info >}}
-This recipe makes a small batch. If using for a cake, it is recommended to triple it. 
-{{< /hint >}}
+> [!NOTE]
+> This recipe makes a small batch. If using for a cake, it is recommended to triple it. 
 
 
 ## Ingredients

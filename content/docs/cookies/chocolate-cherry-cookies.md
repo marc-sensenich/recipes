@@ -6,9 +6,8 @@ date: 2022-11-26T14:05:18-04:00
 # Chocolate Cherry Cookies
 
 ## Ingredients
-{{< hint info >}}
-**Makes ~3 dozen cookies**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~3 dozen cookies**
 
 ### Cookies
 

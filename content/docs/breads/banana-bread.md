@@ -5,9 +5,8 @@ date: 2021-03-19T19:51:46-04:00
 
 # Banana Bread
 
-{{< hint info >}}
-**Makes 1 loaf or ~20 muffins**
-{{< /hint >}}
+> [!NOTE]
+> **Makes 1 loaf or ~20 muffins**
 
 ## Ingredients
 

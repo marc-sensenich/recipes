@@ -5,9 +5,8 @@ date: 2023-03-28T07:54:08-04:00
 
 # Chicago Mild Sauce
 
-{{< hint info >}}
-**Makes 1 cup**
-{{< /hint >}}
+> [!NOTE]
+> **Makes 1 cup**
 
 ## Ingredients
 

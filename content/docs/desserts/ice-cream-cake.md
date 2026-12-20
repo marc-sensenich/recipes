@@ -5,9 +5,8 @@ date: 2023-09-01T18:15:11-04:00
 
 # Ice Cream Cake
 
-{{< hint info >}}
-**This recipe is for an ice cream cake is for a 7" diameter x 3" tall springform pan**
-{{< /hint >}}
+> [!NOTE]
+> **This recipe is for an ice cream cake is for a 7" diameter x 3" tall springform pan**
 
 
 ## Ingredients

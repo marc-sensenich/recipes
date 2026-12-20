@@ -5,9 +5,8 @@ date: 2020-12-05T20:59:56-05:00
 
 # Chocolate Chip Cookies
 
-{{< hint info >}}
-**Makes ~56 cookies using a size 60 scoop**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~56 cookies using a size 60 scoop**
 
 ## Ingredients
 

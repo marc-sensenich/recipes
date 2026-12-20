@@ -5,9 +5,8 @@ date: 2023-01-01T18:52:22-05:00
 
 # Nut Horns
 
-{{< hint info >}}
-**Makes ~3 dozen cookies**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~3 dozen cookies**
 
 ## Ingredients
 

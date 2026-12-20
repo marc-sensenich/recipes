@@ -5,9 +5,8 @@ date: 2021-01-06T18:44:27-05:00
 
 # Brownies
 
-{{< hint info >}}
-**Makes ~9 brownies**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~9 brownies**
 
 
 ## Ingredients

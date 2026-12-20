@@ -5,9 +5,8 @@ date: 2022-08-28T18:05:18-04:00
 
 # Chocolate Mint Cookies
 
-{{< hint info >}}
-**Makes ~2 dozen cookies**
-{{< /hint >}}
+> [!NOTE]
+> **Makes ~2 dozen cookies**
 
 ## Ingredients
 

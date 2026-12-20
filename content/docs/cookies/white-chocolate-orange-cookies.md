@@ -3,9 +3,10 @@ title: "White Chocolate Orange"
 date: 2023-09-01T17:46:50-04:00
 ---
 
-{{< hint info >}}
-**Makes ~5 dozen cookies with a size 70 scoop**
-{{< /hint >}}
+# White Chocolate Orange Cookies
+
+> [!NOTE]
+> **Makes ~5 dozen cookies with a size 70 scoop**
 
 ## Ingredients
 

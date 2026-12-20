@@ -5,9 +5,8 @@ date: 2021-06-13T09:00:59-04:00
 
 # Buttercream
 
-{{< hint info >}}
-**Makes enough buttercream for a 9-inch round 2 layer cake**
-{{< /hint >}}
+> [!NOTE]
+> **Makes enough buttercream for a 9-inch round 2 layer cake**
 
 ## Ingredients
 
